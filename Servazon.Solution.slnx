@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Servazon.APIs/Servazon.APIs.csproj" />
+  <Project Path="Servazon.Application/Servazon.Application.csproj" />
+  <Project Path="Servazon.Domain/Servazon.Domain.csproj" />
+  <Project Path="Servazon.Infrastructure/Servazon.Infrastructure.csproj" />
+</Solution>

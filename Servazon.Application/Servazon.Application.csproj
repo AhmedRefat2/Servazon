@@ -6,4 +6,13 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Servazon.Domain\Servazon.Domain.csproj" />
+    <ProjectReference Include="..\Servazon.Infrastructure\Servazon.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>

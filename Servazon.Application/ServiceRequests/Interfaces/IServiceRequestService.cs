@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Servazon.Application.ServiceRequests.Interfaces
 {
-    internal interface IServiceRequestService
+    public interface IServiceRequestService
     {
         Task<ServiceRequestResponseDto> CreateAsync(CreateServiceRequestDto serviceRequestDto, string customerId,
             CancellationToken cancellationToken = default);

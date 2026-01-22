@@ -15,6 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\Servazon.Application\Servazon.Application.csproj" />
     <ProjectReference Include="..\Servazon.Domain\Servazon.Domain.csproj" />
     <ProjectReference Include="..\Servazon.Infrastructure\Servazon.Infrastructure.csproj" />
   </ItemGroup>

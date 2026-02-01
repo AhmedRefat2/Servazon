@@ -13,7 +13,7 @@ using System.Threading.Tasks;
 
 namespace Servazon.Application.ServiceRequests.UseCases
 {
-    internal class CreateServiceRequestUseCase : IServiceRequestService
+    public class CreateServiceRequestUseCase : IServiceRequestService
     {
         private readonly ServazonContext _dbContext;
         private readonly IValidator<CreateServiceRequestDto> _validator;

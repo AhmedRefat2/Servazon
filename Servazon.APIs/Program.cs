@@ -1,5 +1,7 @@
 
 using Microsoft.EntityFrameworkCore;
+using Servazon.Application.ServiceRequests.Interfaces;
+using Servazon.Application.ServiceRequests.UseCases;
 using Servazon.Infrastructure.Persistence;
 
 namespace Servazon.APIs
@@ -21,7 +23,7 @@ namespace Servazon.APIs
                 dbContextOptions.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
             });
 
-
+            builder.Services.AddScoped<IServiceRequestService, CreateServiceRequestUseCase>();
 
             #endregion
 
